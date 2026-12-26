@@ -20,9 +20,9 @@ void YeastMitochondrialGeneticCode::init_()
   tlnTable_[5] = 16; // ACC -> T
   tlnTable_[6] = 16; // ACG -> T
   tlnTable_[7] = 16; // ACT -> T
-  tlnTable_[8] = 15; // AGA -> S
+  tlnTable_[8] = 1; // AGA -> R
   tlnTable_[9] = 15; // AGC -> S
-  tlnTable_[10] = 15; // AGG -> S
+  tlnTable_[10] = 1; // AGG -> R
   tlnTable_[11] = 15; // AGT -> S
   tlnTable_[12] = 12; // ATA -> M
   tlnTable_[13] = 9; // ATC -> I

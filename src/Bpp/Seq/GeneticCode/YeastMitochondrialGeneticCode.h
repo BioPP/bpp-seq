@@ -12,7 +12,7 @@
 namespace bpp
 {
 /**
- * @brief This class implements the Invertebrate
+ * @brief This class implements the Yeast
  * Mitochondrial genetic code as describe on the NCBI website:
  * http://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi?mode=t#SG3
  */
